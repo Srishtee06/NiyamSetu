@@ -1,0 +1,968 @@
+{
+  "model_id": "bharatgenai/Param2-Embedding-1.4B",
+  "benchmark_30_queries": {
+    "param2_2048d": {
+      "recall_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "mrr": 0.95,
+      "cluster_purity_256d": 0.9917,
+      "exception_trap_detection_rate": 0.8125
+    },
+    "keyword_baseline": {
+      "recall_at_1": 0.7333,
+      "recall_at_3": 0.7667,
+      "mrr": 0.7444
+    },
+    "per_query_results": [
+      {
+        "query_id": "EVAL-01",
+        "language": "Marathi",
+        "query": "माझ्या पतीचा आयकर भरला जातो, मला लाडकी बहीण योजनेचा लाभ मिळेल का?",
+        "expected_passage_ids": [
+          "LB-GR-02",
+          "LB-FAQ-07",
+          "LB-GR-09",
+          "LB-HI-10"
+        ],
+        "param2_top1_passage": "LB-FAQ-07",
+        "param2_top1_clause": "LB-FAQ-07-C1",
+        "param2_top1_text": "Women whose husband or any family member is an income tax payer are strictly not eligible for the Ladki Bahin Yojana monthly benefit, even i...",
+        "param2_top1_cosine": 0.7466,
+        "param2_top3_passages": [
+          "LB-FAQ-07",
+          "LB-GR-02",
+          "LB-HI-10"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-HI-10",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-02",
+        "language": "Hinglish",
+        "query": "ward 4 me 3 din se paani nahi aa raha hai, pipeline tut gayi hai",
+        "expected_passage_ids": [
+          "WAT-MR-03",
+          "WAT-HI-05",
+          "WAT-EN-01",
+          "WAT-EN-02"
+        ],
+        "param2_top1_passage": "WAT-HI-05",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_text": "नागरिक सेवा चार्टर के अनुसार यदि किसी वार्ड में मुख्य पाइपलाइन टूटने के कारण ३ दिनों से अधिक समय तक पानी नहीं आ रहा है, तो यह आपातकालीन श्रे...",
+        "param2_top1_cosine": 0.826,
+        "param2_top3_passages": [
+          "WAT-HI-05",
+          "WAT-MR-03",
+          "WAT-EN-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-EN-02",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-03",
+        "language": "Hindi",
+        "query": "किसान सम्मान निधि में क्या राज्य और केंद्र की आय सीमा और पात्रता नियम अलग हैं?",
+        "expected_passage_ids": [
+          "PK-STATE-05",
+          "PK-CEN-01",
+          "PK-HI-09",
+          "PK-STATE-04"
+        ],
+        "param2_top1_passage": "PK-STATE-05",
+        "param2_top1_clause": "PK-STATE-05-C2",
+        "param2_top1_text": "केंद्र की पीएम-किसान योजना में कोई अलग राज्य आय सीमा नहीं है, परंतु राज्य पूरक अनुदान और तहसील स्तर के भू-अभिलेख सत्यापन नियम केंद्र के सामा...",
+        "param2_top1_cosine": 0.7741,
+        "param2_top3_passages": [
+          "PK-STATE-05",
+          "PK-HI-09",
+          "PK-CEN-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PK-STATE-05",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-04",
+        "language": "Hinglish",
+        "query": "PMAY gharakul yojana madhe utpanna maryada kiti aahe ani kon apatra aahe?",
+        "expected_passage_ids": [
+          "PMAY-MR-01",
+          "PMAY-MR-02",
+          "PMAY-HI-04",
+          "PMAY-EN-06"
+        ],
+        "param2_top1_passage": "PMAY-HI-04",
+        "param2_top1_clause": "PMAY-HI-04-C1",
+        "param2_top1_text": "प्रधानमंत्री आवास योजना शहरी २.० के अंतर्गत ईडब्ल्यूएस (EWS) श्रेणी के लिए वार्षिक पारिवारिक आय सीमा ₹३ लाख, एलआईजी (LIG) के लिए ₹६ लाख तथा ...",
+        "param2_top1_cosine": 0.7385,
+        "param2_top3_passages": [
+          "PMAY-HI-04",
+          "PMAY-MR-01",
+          "PMAY-HI-05"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-EN-06",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-05",
+        "language": "English",
+        "query": "Are women whose family owns a tractor disqualified from Ladki Bahin Yojana?",
+        "expected_passage_ids": [
+          "LB-GR-03",
+          "LB-FAQ-07",
+          "LB-HI-11"
+        ],
+        "param2_top1_passage": "LB-GR-03",
+        "param2_top1_clause": "LB-GR-03-C1",
+        "param2_top1_text": "लाभार्थी कुटुंबाच्या नावावर ट्रॅक्टर वगळता इतर कोणतेही चारचाकी वाहन नोंदणीकृत असल्यास संबंधित महिला या लाभास अपात्र राहतील।",
+        "param2_top1_cosine": 0.7934,
+        "param2_top3_passages": [
+          "LB-GR-03",
+          "LB-FAQ-07",
+          "LB-HI-11"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-FAQ-07",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-06",
+        "language": "Marathi",
+        "query": "लाडकी बहीण योजनेसाठी कुटुंबाचे वार्षिक उत्पन्न किती मर्यादेत असावे आणि किती रुपये मिळतात?",
+        "expected_passage_ids": [
+          "LB-GR-01",
+          "LB-GR-02",
+          "LB-FAQ-06"
+        ],
+        "param2_top1_passage": "PMAY-MR-01",
+        "param2_top1_clause": "PMAY-MR-01-C2",
+        "param2_top1_text": "अल्प उत्पन्न गटासाठी (LIG) कौटुंबिक वार्षिक उत्पन्न मर्यादा ₹६.०० लाख पर्यंत आणि मध्यम उत्पन्न गटासाठी (MIG) ₹९.०० लाख पर्यंत ठेवण्यात आली आ...",
+        "param2_top1_cosine": 0.7542,
+        "param2_top3_passages": [
+          "PMAY-MR-01",
+          "LB-GR-02",
+          "PMAY-HI-04"
+        ],
+        "param2_hit_at_1": false,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-GR-02",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-07",
+        "language": "Hindi",
+        "query": "यदि परिवार में कोई सरकारी नौकरी या पेंशन ले रहा है तो क्या लाडकी बहीण योजना का लाभ मिलेगा?",
+        "expected_passage_ids": [
+          "LB-GR-04",
+          "LB-HI-11",
+          "LB-GR-05"
+        ],
+        "param2_top1_passage": "LB-GR-04",
+        "param2_top1_clause": "LB-GR-04-C1",
+        "param2_top1_text": "ज्या महिलांच्या कुटुंबातील सदस्य भारत सरकार किंवा राज्य शासनाच्या नियमित, कायमस्वरूपी किंवा कंत्राटी सेवेत कार्यरत आहेत अथवा सेवानिवृत्तीनंत...",
+        "param2_top1_cosine": 0.7798,
+        "param2_top3_passages": [
+          "LB-GR-04",
+          "LB-FAQ-07",
+          "LB-GR-05"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-HI-10",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-08",
+        "language": "Hinglish",
+        "query": "yellow ya orange ration card ho to ladki bahin ke liye alag income certificate lagta hai kya?",
+        "expected_passage_ids": [
+          "LB-GR-03",
+          "LB-FAQ-08"
+        ],
+        "param2_top1_passage": "LB-FAQ-08",
+        "param2_top1_clause": "LB-FAQ-08-C1",
+        "param2_top1_text": "If the applicant holds an Orange or Yellow Ration Card issued by the State Food and Civil Supplies Department, an additional tehsildar incom...",
+        "param2_top1_cosine": 0.7287,
+        "param2_top3_passages": [
+          "LB-FAQ-08",
+          "LB-GR-03",
+          "LB-DOCS-13"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-FAQ-08",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-09",
+        "language": "English",
+        "query": "What is the municipal SLA for repairing a burst water pipeline and providing free tankers?",
+        "expected_passage_ids": [
+          "WAT-EN-01",
+          "WAT-EN-02",
+          "WAT-HI-05"
+        ],
+        "param2_top1_passage": "WAT-HI-05",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_text": "नागरिक सेवा चार्टर के अनुसार यदि किसी वार्ड में मुख्य पाइपलाइन टूटने के कारण ३ दिनों से अधिक समय तक पानी नहीं आ रहा है, तो यह आपातकालीन श्रे...",
+        "param2_top1_cosine": 0.7352,
+        "param2_top3_passages": [
+          "WAT-HI-05",
+          "WAT-EN-02",
+          "WAT-EN-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-EN-02",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-10",
+        "language": "Marathi",
+        "query": "वॉर्ड ४ मधील मुख्य जलवाहिनी फुटल्यामुळे पाणी बंद आहे, टँकर सेवा मिळेल का?",
+        "expected_passage_ids": [
+          "WAT-MR-03",
+          "WAT-EN-02",
+          "WAT-EN-01"
+        ],
+        "param2_top1_passage": "WAT-MR-03",
+        "param2_top1_clause": "WAT-MR-03-C2",
+        "param2_top1_text": "व्यासाच्या पिण्याच्या पाण्याच्या जलवाहिनीला गळती लागल्याने व ती फुटल्याने पुढील ४८ तास पाणीपुरवठा कमी दाबाने किंवा तात्पुरता बंद राहणार आहे।",
+        "param2_top1_cosine": 0.7843,
+        "param2_top3_passages": [
+          "WAT-MR-03",
+          "WAT-HI-05",
+          "WAT-EN-02"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-MR-03",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-11",
+        "language": "Hindi",
+        "query": "नल से गंदा और बदबूदार पानी आ रहा है तो नगर निगम कितने घंटे में जांच करेगा?",
+        "expected_passage_ids": [
+          "WAT-MR-04",
+          "WAT-EN-09"
+        ],
+        "param2_top1_passage": "WAT-MR-04",
+        "param2_top1_clause": "WAT-MR-04-C1",
+        "param2_top1_text": "जर नळाला गढूळ, दुर्गंधीयुक्त किंवा सांडपाणी मिसळलेले दूषित पाणी येत असेल तर पाणीपुरवठा विभागाने १२ तासांच्या आत नमुना तपासणी करून गळती शोधणे...",
+        "param2_top1_cosine": 0.7644,
+        "param2_top3_passages": [
+          "WAT-MR-04",
+          "WAT-EN-01",
+          "WAT-EN-09"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-HI-05",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-12",
+        "language": "Hinglish",
+        "query": "ward 7 me nala jam hone se road par paani bhar gaya hai, kitne ghante me safai hogi?",
+        "expected_passage_ids": [
+          "WAT-MR-07",
+          "WAT-HI-08"
+        ],
+        "param2_top1_passage": "WAT-MR-07",
+        "param2_top1_clause": "WAT-MR-07-C1",
+        "param2_top1_text": "प्रभाग क्रमांक ७ व सखल भागातील पावसाळी गटारे आणि नाले तुंबून रस्त्यावर पाणी साचल्यास २४ तासांच्या आत गाळ उपसा व जेटिंग मशीनद्वारे मार्ग मोकळ...",
+        "param2_top1_cosine": 0.7984,
+        "param2_top3_passages": [
+          "WAT-MR-07",
+          "WAT-HI-05",
+          "WAT-EN-02"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-EN-01",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-13",
+        "language": "English",
+        "query": "Who is excluded from PM-KISAN benefits among pensioners and professionals?",
+        "expected_passage_ids": [
+          "PK-CEN-02",
+          "PK-CEN-07"
+        ],
+        "param2_top1_passage": "PK-CEN-02",
+        "param2_top1_clause": "PK-CEN-02-C1",
+        "param2_top1_text": "The following higher economic status categories are excluded from PM-KISAN benefits: all institutional landholders, former and present holde...",
+        "param2_top1_cosine": 0.8205,
+        "param2_top3_passages": [
+          "PK-CEN-02",
+          "PK-FAQ-12",
+          "PK-CEN-07"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PK-CEN-07",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-14",
+        "language": "Marathi",
+        "query": "१ फेब्रुवारी २०१९ नंतर वारसा हक्काने मिळालेल्या शेतीवर पीएम-किसान लाभ मिळतो का?",
+        "expected_passage_ids": [
+          "PK-CEN-03",
+          "PK-MR-11",
+          "PK-STATE-04"
+        ],
+        "param2_top1_passage": "PK-MR-11",
+        "param2_top1_clause": "PK-MR-11-C2",
+        "param2_top1_text": "वारसा हक्काने १ फेब्रुवारी २०१९ नंतर जमीन प्राप्त झालेल्या शेतकऱ्यांना अपवादात्मक तरतुदीनुसार मृत्युपत्र व वारस नोंद सादर केल्यास पात्र मानल...",
+        "param2_top1_cosine": 0.7984,
+        "param2_top3_passages": [
+          "PK-MR-11",
+          "PK-STATE-04",
+          "PK-CEN-03"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PK-MR-11",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-15",
+        "language": "Hindi",
+        "query": "पीएम-किसान योजना में पति और पत्नी दोनों के नाम जमीन हो तो क्या दोनों को किस्त मिलेगी?",
+        "expected_passage_ids": [
+          "PK-STATE-06",
+          "PK-MR-11"
+        ],
+        "param2_top1_passage": "PK-FAQ-13",
+        "param2_top1_clause": "PK-FAQ-13-C1",
+        "param2_top1_text": "Under PM-KISAN FAQ Q19, if cultivable land is in names of different family members (husband, wife and minor children), all land parcels are ...",
+        "param2_top1_cosine": 0.7821,
+        "param2_top3_passages": [
+          "PK-FAQ-13",
+          "PK-STATE-06",
+          "PK-CEN-01"
+        ],
+        "param2_hit_at_1": false,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PK-STATE-06",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-16",
+        "language": "Hinglish",
+        "query": "maharashtra namo shetkari aur pm kisan ke liye 7/12 aur agristack farmer id zaroori hai kya?",
+        "expected_passage_ids": [
+          "PK-STATE-04",
+          "PK-STATE-08"
+        ],
+        "param2_top1_passage": "PK-STATE-04",
+        "param2_top1_clause": "PK-STATE-04-C1",
+        "param2_top1_text": "राज्य कृषी विभागाच्या परिपत्रकानुसार, पीएम-किसान व नमो शेतकरी महासन्मान निधीच्या एकत्रित पडताळणीसाठी महाभुलेख प्रणालीवरील अद्ययावत ७/१२ उतार...",
+        "param2_top1_cosine": 0.748,
+        "param2_top3_passages": [
+          "PK-STATE-04",
+          "PK-STATE-08",
+          "PK-STATE-05"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PK-CEN-01",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-17",
+        "language": "English",
+        "query": "Are families already owning a pucca house anywhere in India eligible for PMAY-Urban 2.0?",
+        "expected_passage_ids": [
+          "PMAY-EN-06",
+          "PMAY-MR-02",
+          "PMAY-HI-04"
+        ],
+        "param2_top1_passage": "PMAY-EN-06",
+        "param2_top1_clause": "PMAY-EN-06-C2",
+        "param2_top1_text": "Families owning any pucca house anywhere in India or having previously availed central or state housing subsidy are strictly disqualified.",
+        "param2_top1_cosine": 0.773,
+        "param2_top3_passages": [
+          "PMAY-EN-06",
+          "PMAY-HI-05",
+          "PMAY-MR-02"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-EN-06",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-18",
+        "language": "Marathi",
+        "query": "भूमिहीन कुटुंबांना घरकुल जागा खरेदीसाठी राज्य शासनाकडून किती अर्थसहाय्य मिळते?",
+        "expected_passage_ids": [
+          "PMAY-MR-10",
+          "PMAY-HI-05"
+        ],
+        "param2_top1_passage": "PMAY-MR-10",
+        "param2_top1_clause": "PMAY-MR-10-C1",
+        "param2_top1_text": "पंडित दीनदयाळ उपाध्याय घरकुल जागा खरेदी अर्थसहाय्य योजनेअंतर्गत अतिक्रमित जागेवर किंवा भूमिहीन असलेल्या पात्र लाभार्थ्यांना ५०० चौ.फूट जागेस...",
+        "param2_top1_cosine": 0.789,
+        "param2_top3_passages": [
+          "PMAY-MR-10",
+          "PMAY-MR-01",
+          "PMAY-MR-03"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-MR-10",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-19",
+        "language": "Hindi",
+        "query": "पीएम आवास योजना ब्याज सब्सिडी (ISS) में होम लोन पर कितनी सहायता मिलती है?",
+        "expected_passage_ids": [
+          "PMAY-HI-09"
+        ],
+        "param2_top1_passage": "PMAY-HI-09",
+        "param2_top1_clause": "PMAY-HI-09-C1",
+        "param2_top1_text": "ब्याज सब्सिडी योजना (ISS) के तहत ₹२५ लाख तक के होम लोन पर ₹१.८० लाख की ब्याज सहायता पाँच वार्षिक किस्तों में दी जाती है, बशर्ते मकान की कीमत...",
+        "param2_top1_cosine": 0.8067,
+        "param2_top3_passages": [
+          "PMAY-HI-09",
+          "PMAY-HI-04",
+          "PMAY-MR-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-HI-09",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-20",
+        "language": "Hinglish",
+        "query": "gramin gharakul yojana me four wheeler ya sarkari naukri hone par kya apatra hote hain?",
+        "expected_passage_ids": [
+          "PMAY-MR-08",
+          "PMAY-MR-02"
+        ],
+        "param2_top1_passage": "PMAY-MR-08",
+        "param2_top1_clause": "PMAY-MR-08-C2",
+        "param2_top1_text": "ज्यांच्याकडे मोटारचलित तीन किंवा चारचाकी वाहन, ५०,००० रुपयांपेक्षा जास्त मर्यादेचे किसान क्रेडिट कार्ड किंवा कुटुंबातील कोणीही सरकारी नोकरीत...",
+        "param2_top1_cosine": 0.7858,
+        "param2_top3_passages": [
+          "PMAY-MR-08",
+          "LB-HI-11",
+          "LB-GR-03"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-FAQ-07",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-21",
+        "language": "English",
+        "query": "Can a ration shop dealer deny food grains if elderly beneficiary fingerprints fail on e-PoS?",
+        "expected_passage_ids": [
+          "WAT-MR-10",
+          "WAT-HI-11"
+        ],
+        "param2_top1_passage": "WAT-MR-10",
+        "param2_top1_clause": "WAT-MR-10-C1",
+        "param2_top1_text": "स्वस्त धान्य दुकानातील ई-पॉस मशीनवर ज्येष्ठ नागरिक किंवा कामगारांचे बोटांचे ठसे जुळत नसल्यास आयरिस स्कॅन किंवा आधार ओटीपीद्वारे रेशन धान्य व...",
+        "param2_top1_cosine": 0.814,
+        "param2_top3_passages": [
+          "WAT-MR-10",
+          "WAT-HI-11",
+          "PMAY-MR-08"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-FAQ-08",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-22",
+        "language": "Marathi",
+        "query": "रेशन दुकानावर बोटांचे ठसे जुळत नसतील तर पर्यायी पद्धतीने धान्य मिळते का?",
+        "expected_passage_ids": [
+          "WAT-MR-10",
+          "WAT-HI-11"
+        ],
+        "param2_top1_passage": "WAT-MR-10",
+        "param2_top1_clause": "WAT-MR-10-C1",
+        "param2_top1_text": "स्वस्त धान्य दुकानातील ई-पॉस मशीनवर ज्येष्ठ नागरिक किंवा कामगारांचे बोटांचे ठसे जुळत नसल्यास आयरिस स्कॅन किंवा आधार ओटीपीद्वारे रेशन धान्य व...",
+        "param2_top1_cosine": 0.7454,
+        "param2_top3_passages": [
+          "WAT-MR-10",
+          "WAT-HI-11",
+          "LB-DOCS-12"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-MR-10",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-23",
+        "language": "Hindi",
+        "query": "ई-केवाईसी लंबित होने पर क्या राशन डीलर अपवाद रजिस्टर से अनाज दे सकता है?",
+        "expected_passage_ids": [
+          "WAT-HI-11",
+          "WAT-MR-10"
+        ],
+        "param2_top1_passage": "WAT-HI-11",
+        "param2_top1_clause": "WAT-HI-11-C1",
+        "param2_top1_text": "राशन कार्ड में आधार ई-केवाईसी लंबित होने या अंगूठे का निशान न मिलने की स्थिति में राशन डीलर द्वारा लाभार्थी को वापस नहीं लौटाया जा सकता।",
+        "param2_top1_cosine": 0.7387,
+        "param2_top3_passages": [
+          "WAT-HI-11",
+          "WAT-MR-10",
+          "PK-STATE-08"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-HI-11",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-24",
+        "language": "English",
+        "query": "Can a woman married into Maharashtra from another state apply for Ladki Bahin Yojana?",
+        "expected_passage_ids": [
+          "LB-GR-09"
+        ],
+        "param2_top1_passage": "LB-GR-09",
+        "param2_top1_clause": "LB-GR-09-C1",
+        "param2_top1_text": "ज्या महिलांनी परराज्यातून विवाह करून महाराष्ट्रात स्थलांतर केले आहे, त्यांना पतीचे १५ वर्षांचे महाराष्ट्रातील अधिवास प्रमाणपत्र किंवा रेशन क...",
+        "param2_top1_cosine": 0.7476,
+        "param2_top3_passages": [
+          "LB-GR-09",
+          "LB-GR-01",
+          "LB-FAQ-06"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-FAQ-06",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-25",
+        "language": "Marathi",
+        "query": "जर महिला दुसऱ्या सरकारी योजनेतून दरमहा ₹१,५०० पेक्षा जास्त मदत घेत असेल तर लाडकी बहीण मिळेल का?",
+        "expected_passage_ids": [
+          "LB-GR-05"
+        ],
+        "param2_top1_passage": "LB-HI-10",
+        "param2_top1_clause": "LB-HI-10-C1",
+        "param2_top1_text": "मुख्यमंत्री माझी लाडकी बहीण योजना के अंतर्गत पात्र महिलाओं को प्रति माह ₹१,५०० की सहायता राशि दी जाती है।",
+        "param2_top1_cosine": 0.8368,
+        "param2_top3_passages": [
+          "LB-HI-10",
+          "LB-GR-05",
+          "LB-GR-01"
+        ],
+        "param2_hit_at_1": false,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "LB-GR-05",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-26",
+        "language": "Hindi",
+        "query": "पीएम-किसान में यदि आयकर दाता ने गलती से किस्त ले ली हो तो वसूली या सरेंडर कैसे होता है?",
+        "expected_passage_ids": [
+          "PK-EN-10",
+          "PK-CEN-02"
+        ],
+        "param2_top1_passage": "PK-EN-10",
+        "param2_top1_clause": "PK-EN-10-C1",
+        "param2_top1_text": "If an ineligible beneficiary who paid income tax received PM-KISAN installments, the State Nodal Officer must initiate recovery through the ...",
+        "param2_top1_cosine": 0.7557,
+        "param2_top3_passages": [
+          "PK-EN-10",
+          "PK-FAQ-12",
+          "PK-CEN-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-HI-09",
+        "keyword_hit_at_1": false,
+        "keyword_hit_at_3": false
+      },
+      {
+        "query_id": "EVAL-27",
+        "language": "Hinglish",
+        "query": "PMAY 2.0 me EWS makan ka minimum carpet area aur mahila malikana haq kya hai?",
+        "expected_passage_ids": [
+          "PMAY-EN-07",
+          "PMAY-EN-11"
+        ],
+        "param2_top1_passage": "PMAY-EN-11",
+        "param2_top1_clause": "PMAY-EN-11-C2",
+        "param2_top1_text": "A built-up carpet area of minimum 30 sq. meters for EWS category is mandatory under the scheme norms.",
+        "param2_top1_cosine": 0.7434,
+        "param2_top3_passages": [
+          "PMAY-EN-11",
+          "PMAY-HI-04",
+          "PMAY-EN-06"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "PMAY-EN-11",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-28",
+        "language": "English",
+        "query": "Are commercial shops eligible for free municipal emergency drinking water tankers?",
+        "expected_passage_ids": [
+          "WAT-EN-02"
+        ],
+        "param2_top1_passage": "WAT-EN-02",
+        "param2_top1_clause": "WAT-EN-02-C2",
+        "param2_top1_text": "Commercial establishments are excluded from free emergency tanker allocation unless a declared civic emergency is active.",
+        "param2_top1_cosine": 0.8049,
+        "param2_top3_passages": [
+          "WAT-EN-02",
+          "WAT-HI-05",
+          "WAT-MR-03"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-EN-02",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-29",
+        "language": "Marathi",
+        "query": "नाल्यात कचरा किंवा प्लास्टिक टाकल्यास महापालिकेचा किती दंड आकारला जातो?",
+        "expected_passage_ids": [
+          "WAT-MR-07"
+        ],
+        "param2_top1_passage": "WAT-MR-07",
+        "param2_top1_clause": "WAT-MR-07-C2",
+        "param2_top1_text": "घनकचरा किंवा प्लास्टिक नाल्यात टाकल्यास संबंधित आस्थापनेवर ₹५,००० दंड आकारला जाईल।",
+        "param2_top1_cosine": 0.8182,
+        "param2_top3_passages": [
+          "WAT-MR-07",
+          "WAT-MR-04",
+          "MCGM-MR-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-MR-07",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      },
+      {
+        "query_id": "EVAL-30",
+        "language": "Hinglish",
+        "query": "water bill rebate milta hai kya agar 7 din se kam paani band raha ho?",
+        "expected_passage_ids": [
+          "WAT-EN-06"
+        ],
+        "param2_top1_passage": "WAT-EN-06",
+        "param2_top1_clause": "WAT-EN-06-C2",
+        "param2_top1_text": "Citizens are not eligible for water bill rebate unless complete disruption exceeds 7 consecutive days due to municipal fault.",
+        "param2_top1_cosine": 0.8308,
+        "param2_top3_passages": [
+          "WAT-EN-06",
+          "WAT-HI-05",
+          "WAT-EN-01"
+        ],
+        "param2_hit_at_1": true,
+        "param2_hit_at_3": true,
+        "keyword_top1_passage": "WAT-EN-06",
+        "keyword_hit_at_1": true,
+        "keyword_hit_at_3": true
+      }
+    ]
+  },
+  "benchmark_22_languages": {
+    "param2_top1_accuracy": 1.0,
+    "param2_top3_accuracy": 1.0,
+    "keyword_top1_accuracy": 0.3182,
+    "keyword_top3_accuracy": 0.3182,
+    "per_language_results": [
+      {
+        "num": 1,
+        "language": "Assamese",
+        "query": "ৱাৰ্ড ৪ ত যোৱা ৩ দিন ধৰি খোৱা পানী অহা নাই, পানীৰ পাইপলাইন ফাটি গৈছে।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.846,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 2,
+        "language": "Bengali",
+        "query": "ওয়ার্ড ৪-এ গত ৩ দিন ধরে পানীয় জল আসছে না, প্রধান পাইপলাইন ফেটে গেছে।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8571,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 3,
+        "language": "Bodo",
+        "query": "वार्ड 4 आव थांनाय 3 साननिफ्राय लोंनाय दै फैआखै, दैनि पाइपलाइन गाज्रि जाबाय।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.849,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-HI-05-C2",
+        "keyword_pass": true
+      },
+      {
+        "num": 4,
+        "language": "Dogri",
+        "query": "वार्ड 4 च पिछले 3 दिनें थमां पीणे दा पानी नेईं आ करदा ऐ, पाइपलाइन फटी गेदी ऐ।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8496,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-HI-05-C2",
+        "keyword_pass": true
+      },
+      {
+        "num": 5,
+        "language": "Gujarati",
+        "query": "વોર્ડ ૪ માં છેલ્લા ૩ દિવસથી પીવાનું પાણી આવતું નથી, મુખ્ય પાઇપલાઇન તૂટી ગઈ છે.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8431,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 6,
+        "language": "Hindi",
+        "query": "वार्ड 4 में पिछले 3 दिनों से पीने का पानी नहीं आ रहा है, मुख्य पाइपलाइन टूट गई है।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8554,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-HI-05-C1",
+        "keyword_pass": true
+      },
+      {
+        "num": 7,
+        "language": "Kannada",
+        "query": "ವಾರ್ಡ್ 4 ರಲ್ಲಿ ಕಳೆದ 3 ದಿನಗಳಿಂದ ಕುಡಿಯುವ ನೀರು ಬರುತ್ತಿಲ್ಲ, ಮುಖ್ಯ ಪೈಪ್‌ಲೈನ್ ಒಡೆದು ಹೋಗಿದೆ.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8518,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 8,
+        "language": "Kashmiri",
+        "query": "وارڈ 4 منز چھُ پٔتمیو 3 دۄہو پؠٹھہٕ چینہٕ آب یِوان نہٕ، آبہٕ پائپ لاین چھِ پھٔٹمٕژ۔",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.7517,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 9,
+        "language": "Konkani",
+        "query": "वॉर्ड ४ मदें गेल्या ३ दिसां सावन पिवपाचें उदक येना, मुख्य नळ फुटला.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8302,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-MR-03-C1",
+        "keyword_pass": true
+      },
+      {
+        "num": 10,
+        "language": "Maithili",
+        "query": "वार्ड 4 मे पिछला 3 दिन सँ पिवयवला पानि नहि आबि रहल अछि, मुख्य पाइपलाइन टूटि गेल अछि।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8505,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-HI-05-C1",
+        "keyword_pass": true
+      },
+      {
+        "num": 11,
+        "language": "Malayalam",
+        "query": "വാർഡ് 4-ൽ കഴിഞ്ഞ 3 ദിവസമായി കുടിവെള്ളം ലഭിക്കുന്നില്ല, പ്രധാന പൈപ്പ്‌ലൈൻ പൊട്ടിയിരിക്കുകയാണ്.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8534,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 12,
+        "language": "Manipuri (Meitei)",
+        "query": "ꯋꯥꯔꯗ ꯴ ꯗꯥ ꯍꯧꯈꯤꯕꯥ ꯅꯨꯃꯤꯠ ꯳ ꯅꯤ ꯁꯤꯗꯥ ꯊꯛꯅꯕꯥ ꯏꯁꯤꯡ ꯂꯥꯛꯇ꯭ꯔꯦ, ꯄꯥꯏꯄꯂꯥꯏꯟ ꯀꯥꯌꯈ꯭ꯔꯦ꯫",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.7742,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 13,
+        "language": "Marathi",
+        "query": "वॉर्ड ४ मध्ये गेल्या ३ दिवसांपासून पिण्याचे पाणी येत नाही, मुख्य जलवाहिनी फुटली आहे.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8333,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-MR-03-C1",
+        "keyword_pass": true
+      },
+      {
+        "num": 14,
+        "language": "Nepali",
+        "query": "वार्ड ४ मा विगत ३ दिनदेखि पिउने पानी आइरहेको छैन, मुख्य पाइपलाइन फुटेको छ।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8503,
+        "param2_pass": true,
+        "keyword_top1_clause": "WAT-HI-05-C1",
+        "keyword_pass": true
+      },
+      {
+        "num": 15,
+        "language": "Odia",
+        "query": "ୱାର୍ଡ ୪ ରେ ଗତ ୩ ଦିନ ହେବ ପିଇବା ପାଣି ଆସୁନାହିଁ, ମୁଖ୍ୟ ପାଇପଲାଇନ ଫାଟିଯାଇଛି।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8528,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 16,
+        "language": "Punjabi",
+        "query": "ਵਾਰਡ 4 ਵਿੱਚ ਪਿਛਲੇ 3 ਦਿਨਾਂ ਤੋਂ ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਨਹੀਂ ਆ ਰਿਹਾ, ਮੁੱਖ ਪਾਈਪਲਾਈਨ ਟੁੱਟ ਗਈ ਹੈ।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8516,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 17,
+        "language": "Sanskrit",
+        "query": "चतुर्थे प्रकोष्ठे गतत्रिभ्यः दिनेभ्यः पेयजलं न आगच्छति, मुख्यजलनलिका भग्ना अस्ति।",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.7884,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 18,
+        "language": "Santali",
+        "query": "ᱣᱟᱨᱰ ᱔ ᱨᱮ ᱯᱟᱨᱚᱢᱮᱱ ᱓ ᱫᱤᱱ ᱠᱷᱚᱱ ᱧᱩ ᱫᱟᱜ ᱵᱟᱝ ᱦᱤᱡᱩᱜ ᱠᱟᱱᱟ, ᱢᱩᱲᱩᱛ ᱯᱟᱭᱤᱯᱞᱟᱭᱤᱱ ᱨᱟᱹᱯᱩᱫ ᱟᱠᱟᱱᱟ᱾",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8153,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 19,
+        "language": "Sindhi",
+        "query": "وارڊ 4 ۾ گذريل 3 ڏينهن کان پيئڻ جو پاڻي نه پيو اچي، مکيه پائيپ لائين ڦاٽي وئي آهي.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.7709,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 20,
+        "language": "Tamil",
+        "query": "வார்டு 4-ல் கடந்த 3 நாட்களாக குடிநீர் வரவில்லை, பிரதான குழாய் உடைந்துள்ளது.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8434,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 21,
+        "language": "Telugu",
+        "query": "వార్డు 4 లో గత 3 రోజులుగా త్రాగునీరు రావడం లేదు, ప్రధాన పైప్‌లైన్ పగిలిపోయింది.",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8396,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      },
+      {
+        "num": 22,
+        "language": "Urdu",
+        "query": "وارڈ 4 میں پچھلے 3 دنوں سے پینے کا پانی نہیں آ رہا ہے، مین پائپ لائن ٹوٹ گئی ہے۔",
+        "param2_top1_clause": "WAT-HI-05-C1",
+        "param2_top1_scheme": "Municipal Water Supply & Civic Grievance Charter",
+        "param2_cosine": 0.8538,
+        "param2_pass": true,
+        "keyword_top1_clause": "NONE (0 lexical overlap)",
+        "keyword_pass": false
+      }
+    ]
+  }
+}

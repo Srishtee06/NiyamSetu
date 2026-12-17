@@ -1,0 +1,272 @@
+[
+  {
+    "query_id": "EVAL-01",
+    "query": "माझ्या पतीचा आयकर भरला जातो, मला लाडकी बहीण योजनेचा लाभ मिळेल का?",
+    "language": "Marathi",
+    "expected_passage_ids": ["LB-GR-02", "LB-FAQ-07", "LB-GR-09", "LB-HI-10"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-02",
+    "query": "ward 4 me 3 din se paani nahi aa raha hai, pipeline tut gayi hai",
+    "language": "Hinglish",
+    "expected_passage_ids": ["WAT-MR-03", "WAT-HI-05", "WAT-EN-01", "WAT-EN-02"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-03",
+    "query": "किसान सम्मान निधि में क्या राज्य और केंद्र की आय सीमा और पात्रता नियम अलग हैं?",
+    "language": "Hindi",
+    "expected_passage_ids": ["PK-STATE-05", "PK-CEN-01", "PK-HI-09", "PK-STATE-04"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": true
+  },
+  {
+    "query_id": "EVAL-04",
+    "query": "PMAY gharakul yojana madhe utpanna maryada kiti aahe ani kon apatra aahe?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["PMAY-MR-01", "PMAY-MR-02", "PMAY-HI-04", "PMAY-EN-06"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-05",
+    "query": "Are women whose family owns a tractor disqualified from Ladki Bahin Yojana?",
+    "language": "English",
+    "expected_passage_ids": ["LB-GR-03", "LB-FAQ-07", "LB-HI-11"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-06",
+    "query": "लाडकी बहीण योजनेसाठी कुटुंबाचे वार्षिक उत्पन्न किती मर्यादेत असावे आणि किती रुपये मिळतात?",
+    "language": "Marathi",
+    "expected_passage_ids": ["LB-GR-01", "LB-GR-02", "LB-FAQ-06"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-07",
+    "query": "यदि परिवार में कोई सरकारी नौकरी या पेंशन ले रहा है तो क्या लाडकी बहीण योजना का लाभ मिलेगा?",
+    "language": "Hindi",
+    "expected_passage_ids": ["LB-GR-04", "LB-HI-11", "LB-GR-05"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-08",
+    "query": "yellow ya orange ration card ho to ladki bahin ke liye alag income certificate lagta hai kya?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["LB-GR-03", "LB-FAQ-08"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-09",
+    "query": "What is the municipal SLA for repairing a burst water pipeline and providing free tankers?",
+    "language": "English",
+    "expected_passage_ids": ["WAT-EN-01", "WAT-EN-02", "WAT-HI-05"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-10",
+    "query": "वॉर्ड ४ मधील मुख्य जलवाहिनी फुटल्यामुळे पाणी बंद आहे, टँकर सेवा मिळेल का?",
+    "language": "Marathi",
+    "expected_passage_ids": ["WAT-MR-03", "WAT-EN-02", "WAT-EN-01"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-11",
+    "query": "नल से गंदा और बदबूदार पानी आ रहा है तो नगर निगम कितने घंटे में जांच करेगा?",
+    "language": "Hindi",
+    "expected_passage_ids": ["WAT-MR-04", "WAT-EN-09"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-12",
+    "query": "ward 7 me nala jam hone se road par paani bhar gaya hai, kitne ghante me safai hogi?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["WAT-MR-07", "WAT-HI-08"],
+    "expected_cluster_id": "CLU-W7-DRAIN",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-13",
+    "query": "Who is excluded from PM-KISAN benefits among pensioners and professionals?",
+    "language": "English",
+    "expected_passage_ids": ["PK-CEN-02", "PK-CEN-07"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-14",
+    "query": "१ फेब्रुवारी २०१९ नंतर वारसा हक्काने मिळालेल्या शेतीवर पीएम-किसान लाभ मिळतो का?",
+    "language": "Marathi",
+    "expected_passage_ids": ["PK-CEN-03", "PK-MR-11", "PK-STATE-04"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-15",
+    "query": "पीएम-किसान योजना में पति और पत्नी दोनों के नाम जमीन हो तो क्या दोनों को किस्त मिलेगी?",
+    "language": "Hindi",
+    "expected_passage_ids": ["PK-STATE-06", "PK-MR-11"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-16",
+    "query": "maharashtra namo shetkari aur pm kisan ke liye 7/12 aur agristack farmer id zaroori hai kya?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["PK-STATE-04", "PK-STATE-08"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-17",
+    "query": "Are families already owning a pucca house anywhere in India eligible for PMAY-Urban 2.0?",
+    "language": "English",
+    "expected_passage_ids": ["PMAY-EN-06", "PMAY-MR-02", "PMAY-HI-04"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-18",
+    "query": "भूमिहीन कुटुंबांना घरकुल जागा खरेदीसाठी राज्य शासनाकडून किती अर्थसहाय्य मिळते?",
+    "language": "Marathi",
+    "expected_passage_ids": ["PMAY-MR-10", "PMAY-HI-05"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-19",
+    "query": "पीएम आवास योजना ब्याज सब्सिडी (ISS) में होम लोन पर कितनी सहायता मिलती है?",
+    "language": "Hindi",
+    "expected_passage_ids": ["PMAY-HI-09"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-20",
+    "query": "gramin gharakul yojana me four wheeler ya sarkari naukri hone par kya apatra hote hain?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["PMAY-MR-08", "PMAY-MR-02"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-21",
+    "query": "Can a ration shop dealer deny food grains if elderly beneficiary fingerprints fail on e-PoS?",
+    "language": "English",
+    "expected_passage_ids": ["WAT-MR-10", "WAT-HI-11"],
+    "expected_cluster_id": "CLU-RATION-KYC",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-22",
+    "query": "रेशन दुकानावर बोटांचे ठसे जुळत नसतील तर पर्यायी पद्धतीने धान्य मिळते का?",
+    "language": "Marathi",
+    "expected_passage_ids": ["WAT-MR-10", "WAT-HI-11"],
+    "expected_cluster_id": "CLU-RATION-KYC",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-23",
+    "query": "ई-केवाईसी लंबित होने पर क्या राशन डीलर अपवाद रजिस्टर से अनाज दे सकता है?",
+    "language": "Hindi",
+    "expected_passage_ids": ["WAT-HI-11", "WAT-MR-10"],
+    "expected_cluster_id": "CLU-RATION-KYC",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-24",
+    "query": "Can a woman married into Maharashtra from another state apply for Ladki Bahin Yojana?",
+    "language": "English",
+    "expected_passage_ids": ["LB-GR-09"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-25",
+    "query": "जर महिला दुसऱ्या सरकारी योजनेतून दरमहा ₹१,५०० पेक्षा जास्त मदत घेत असेल तर लाडकी बहीण मिळेल का?",
+    "language": "Marathi",
+    "expected_passage_ids": ["LB-GR-05"],
+    "expected_cluster_id": "CLU-LADKI-TAX",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-26",
+    "query": "पीएम-किसान में यदि आयकर दाता ने गलती से किस्त ले ली हो तो वसूली या सरेंडर कैसे होता है?",
+    "language": "Hindi",
+    "expected_passage_ids": ["PK-EN-10", "PK-CEN-02"],
+    "expected_cluster_id": "CLU-PMKISAN-DOC",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-27",
+    "query": "PMAY 2.0 me EWS makan ka minimum carpet area aur mahila malikana haq kya hai?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["PMAY-EN-07", "PMAY-EN-11"],
+    "expected_cluster_id": "CLU-PMAY-GHAR",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-28",
+    "query": "Are commercial shops eligible for free municipal emergency drinking water tankers?",
+    "language": "English",
+    "expected_passage_ids": ["WAT-EN-02"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-29",
+    "query": "नाल्यात कचरा किंवा प्लास्टिक टाकल्यास महापालिकेचा किती दंड आकारला जातो?",
+    "language": "Marathi",
+    "expected_passage_ids": ["WAT-MR-07"],
+    "expected_cluster_id": "CLU-W7-DRAIN",
+    "expects_exception_trap": false,
+    "expects_conflict_alert": false
+  },
+  {
+    "query_id": "EVAL-30",
+    "query": "water bill rebate milta hai kya agar 7 din se kam paani band raha ho?",
+    "language": "Hinglish",
+    "expected_passage_ids": ["WAT-EN-06"],
+    "expected_cluster_id": "CLU-W4-WATER",
+    "expects_exception_trap": true,
+    "expects_conflict_alert": false
+  }
+]

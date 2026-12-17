@@ -1,0 +1,19 @@
+# Environment & build artifacts
+.env
+*.env.local
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.tools/
+*.npz
+.pytest_cache/
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store

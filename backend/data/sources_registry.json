@@ -1,0 +1,153 @@
+[
+  {
+    "source_key": "nha_pmjay",
+    "name": "National Health Authority (PM-JAY / Ayushman Bharat KB)",
+    "url": "https://supportbeta.nha.gov.in/kb/faq.php?cid=2",
+    "authority": "Central Government (NHA)",
+    "domain": "Healthcare & Hospital Empanelment",
+    "ingest_status": "scraped_200_ok",
+    "notes": "Live-fetched TMS & PM-JAY hospital FAQ rules (helpline 14413, speciality restrictions, MEDCO confidentiality).",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 58,
+    "sample_extracted_headings": [
+      "Hospital Toll-Free Helpline No. 14413",
+      "This section provides answers to frequently asked questions on the TMS application.",
+      "User Instructions for Forced Password Change and Profile Setting in TMS",
+      "Can a hospital provide treatment for specialities which are not specified a the time of empanelment?",
+      "Can a MEDCO share the information / record of patient to anyone?"
+    ]
+  },
+  {
+    "source_key": "mahadbt",
+    "name": "MahaDBT — Aaple Sarkar DBT Portal",
+    "url": "https://mahadbt.maharashtra.gov.in/",
+    "authority": "Government of Maharashtra",
+    "domain": "Scholarships & Direct Benefit Transfer",
+    "ingest_status": "scraped_200_ok",
+    "notes": "Live-fetched Post-Matric, Freeship, Maintenance Allowance, and Shahu Maharaj Merit Scholarship schemes.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 287,
+    "sample_extracted_headings": [
+      "Post Matric Scholarship Social Justice and Special Assistance Department",
+      "School Education and Sports Department",
+      "OBC, SEBC, VJNT & SBC Welfare Department",
+      "Directorate of Medical Education and Research",
+      "Mahatma Phule Krishi Vidyapeeth, Rahuri"
+    ]
+  },
+  {
+    "source_key": "mcgm_bmc",
+    "name": "BMC / MCGM Citizen Portal",
+    "url": "https://portal.mcgm.gov.in/irj/portal/anonymous",
+    "authority": "Municipal Corporation of Greater Mumbai",
+    "domain": "Municipal Water Supply, Drainage & Civic Services",
+    "ingest_status": "scraped_200_ok",
+    "notes": "Civic portal reference for hydraulic water supply SLA, Ward notices, and stormwater drainage charters.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 1,
+    "sample_extracted_headings": [
+      "Could not open iView. The iView is not compatible with your browser, operating system, or device. Contact your system administrator for more information."
+    ]
+  },
+  {
+    "source_key": "ladki_bahin_info",
+    "name": "Majhi Ladki Bahin Yojana — Scheme Information",
+    "url": "https://ladakibahin.maharashtra.gov.in/scheme_information",
+    "authority": "Maharashtra Women & Child Development Dept.",
+    "domain": "Women Financial Assistance (DBT)",
+    "ingest_status": "official_pdf_integrated",
+    "notes": "Portal returned HTTP 403 to automated scraper; official Maharashtra WCD GRs and poster rules integrated.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 403
+  },
+  {
+    "source_key": "ladki_bahin_docs",
+    "name": "Majhi Ladki Bahin Yojana — Required Documents",
+    "url": "https://ladakibahin.maharashtra.gov.in/required_documents",
+    "authority": "Maharashtra Women & Child Development Dept.",
+    "domain": "Eligibility & Document Rules",
+    "ingest_status": "official_pdf_integrated",
+    "notes": "Integrated all 7 official document clauses from attached Maharashtra WCD poster (15-yr domicile, Yellow/Orange vs White ration card, newlywed rule, Helpline 181).",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 403
+  },
+  {
+    "source_key": "maharashtra_gr",
+    "name": "Maharashtra Government Resolutions (GR) Portal",
+    "url": "https://gr.maharashtra.gov.in/1145/Government-Resolutions",
+    "authority": "Government of Maharashtra",
+    "domain": "State Government Resolutions & Corrigenda",
+    "ingest_status": "scraped_200_ok",
+    "notes": "State GR portal linked across Ladki Bahin, Namo Shetkari, PMAY Gharakul, and Food & Civil Supplies GRs.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 21,
+    "sample_extracted_headings": [
+      "शासन निर्णय - महाराष्ट्र शासनाचे अधिकृत संकेतस्थळ, भारत",
+      "विभागाचे नाव -- सर्व विभाग -- अन्न व औषध प्रशासन (२४ जून २०२६ पासून) अन्‍न, नागरी पुरवठा व ग्राहक संरक्षण विभाग अल्पसंख्याक विकास विभाग आदिवासी विकास विभाग इतर मागास बहुजन कल्याण विभाग इलेक्ट्रॉनिक्स, माहिती तंत्रज्ञान व कृत्रिम बुद्धिमत्ता विभाग उच्च व तंत्र शिक्षण विभाग उद्योग व खनिकर्म विभाग (२४ जून २०२६ पासून) उद्योग, उर्जा व कामगार विभाग (२३ जून २०२६ पर्यंत) ऊर्जा विभाग (२४ जून २०२६ पासून) क्रीडा विभाग (२४ जून २०२६ पासून) कृषी विभाग (२४ जून २०२६ पासून) कृषी,पशुसंवर्धन, दुग्‍धव्‍यवसाय विकास व मत्‍स्‍यव्‍यवसाय विभाग (२३ जून २०२६ पर्यंत) कामगार विभाग (२४ जून २०२६ पासून) कौशल्य विकास व उदयोजकता विभाग ग्राम विकास विभाग गृह विभाग (२३ जून २०२६ पर्यंत) गृह विभाग (२४ जून २०२६ पासून) गृहनिर्माण विभाग जलसंधारण विभाग (२३ जून २०२६ पर्यंत) जलसंपदा विभाग दिव्यांग कल्याण विभाग नगर विकास विभाग नियोजन विभाग पणन विभाग (२४ जून २०२६ पासून) पर्यटन व सांस्कृतिक कार्य विभाग (२३ जून २०२६ पर्यंत) पर्यटन विभाग (२४ जून २०२६ पासून) पर्यावरण विभाग परिवहन विभाग (२४ जून २०२६ पासून) पशुसंवर्धन, दुग्‍धव्‍यवसाय विकास व मत्‍स्‍यव्‍यवसाय विभाग (२४ जून २०२६ पासून) पाणीपुरवठा व स्वच्छता विभाग मृद व जलसंधारण विभाग (२४ जून २०२६ पासून) मदत व पुनर्वसन विभाग (२४ जून २०२६ पासून) मराठी भाषा विभाग महसूल व वन विभाग (२३ जून २०२६ पर्यंत) महसूल विभाग(भूसंपादन सह)विभाग (२४ जून २०२६ पासून) महिला व बाल विकास विभाग माहिती व जनसंपर्क विभाग (२४ जून २०२६ पासून) राजशिष्टाचार विभाग (२४ जून २०२६ पासून) वैद्यकीय शिक्षण व औषधी द्रव्‍ये विभाग (२३ जून २०२६ पर्यंत) वैद्यकीय शिक्षण विभाग (२४ जून २०२६ पासून) वन विभाग (२४ जून २०२६ पासून) वस्‍त्रोद्योग विभाग (२४ जून २०२६ पासून) वित्त विभाग विधी व न्याय विभाग शालेय शिक्षण व क्रीडा विभाग (२३ जून २०२६ पर्यंत) शालेय शिक्षण विभाग (२४ जून २०२६ पासून) संसदीय कार्य विभाग सहकार विभाग (२४ जून २०२६ पासून) सहकार, पणन व वस्‍त्रोद्योग विभाग (२३ जून २०२६ पर्यंत) सामाजिक न्‍याय व विशेष सहाय्य विभाग सामान्य प्रशासन विभाग (२३ जून २०२६ पर्यंत) सामान्य प्रशासन विभाग (२४ जून २०२६ पासून) सार्वजनिक आरोग्य विभाग सार्वजनिक बांधकाम विभाग सांस्कृतिक कार्य विभाग (२४ जून २०२६ पासून)",
+      "महत्वाचा शब्द Maximum length of 50 characters",
+      "दिनांकापासून दिनांकापासूनची तारीख निवडल्यावर, तीच तारीख दिनांकापर्यंतसाठी निवडली जाईल 📅 DD/MM/YYYY",
+      "सांकेतांक क्रमांक (Maximum length of 18 characters) (अंशतः सांकेतांक अनुमती उदा. YYYYMMDD)"
+    ]
+  },
+  {
+    "source_key": "pmkisan",
+    "name": "PM-KISAN Samman Nidhi Official Portal",
+    "url": "https://pmkisan.gov.in/Sitemap.aspx",
+    "authority": "Ministry of Agriculture & Farmers Welfare (Central)",
+    "domain": "Farmer Income Support",
+    "ingest_status": "scraped_200_ok_plus_pdf",
+    "notes": "Integrated official 24-question PM-KISAN FAQ PDF + Central operational guidelines and exclusion rules.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 31,
+    "sample_extracted_headings": [
+      "Sitemap :: PMKisan Samman Nidhi भारत सरकार GOVERNMENT OF INDIA",
+      "कृषि एवं किसान कल्याण मंत्रालय MINISTRY OF AGRICULTURE & FARMERS WELFARE",
+      "Department of Agriculture and Farmers Welfare",
+      "Ministry of Agriculture and Farmers Welfare",
+      "Guidelines Operational Guidelines Revised Operational Guidelines"
+    ]
+  },
+  {
+    "source_key": "cpgrams_portal",
+    "name": "CPGRAMS — Centralized Public Grievance Portal",
+    "url": "https://pgportal.gov.in/",
+    "authority": "DARPG (Ministry of Personnel, Public Grievances & Pensions)",
+    "domain": "Central & State Grievance Redressal",
+    "ingest_status": "scraped_200_ok_plus_pdf",
+    "notes": "Integrated 44-page CPGRAMS 6.0 User Manual PDF (horizontal transfer limit of 3, bulk disposal, monitoring desk).",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 22,
+    "sample_extracted_headings": [
+      "CPGRAMS-Home भारत सरकार Government of India",
+      "कार्मिक, लोक शिकायत और पेंशन मंत्रालय Ministry of Personnel, Public Grievances & Pensions",
+      "Centralized Public Grievance Redress And Monitoring System",
+      "View Status Grievance Status Appeal Status",
+      "Nodal PG Officers Central Government State Government"
+    ]
+  },
+  {
+    "source_key": "cpgrams_faq",
+    "name": "CPGRAMS Official Grievance Redressal FAQ",
+    "url": "https://pgportal.gov.in/Home/Faq",
+    "authority": "DARPG, Government of India",
+    "domain": "Grievance SLA, Exclusions & Escalation",
+    "ingest_status": "scraped_200_ok",
+    "notes": "Live-fetched 21-day SLA, interim reply rule, subjudice/court judgment exclusions, and State Govt forwarding rules.",
+    "last_checked_at": "2026-12-17T07:07:41.383531+00:00",
+    "last_http_status": 200,
+    "extracted_lines_count": 53,
+    "sample_extracted_headings": [
+      "कार्मिक, लोक शिकायत और पेंशन मंत्रालय Ministry of Personnel, Public Grievances & Pensions",
+      "Centralized Public Grievance Redress And Monitoring System",
+      "View Status Grievance Status Appeal Status",
+      "Nodal PG Officers Central Government State Government",
+      "Redress Process Redress Process Flow"
+    ]
+  }
+]
